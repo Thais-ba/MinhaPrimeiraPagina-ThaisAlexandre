@@ -1,0 +1,15 @@
+{% extends "seguros/base.html" %}
+{% block content %}
+    <h2>Busca de Seguros</h2>
+    <form method="GET">
+        <input type="text" name="q" placeholder="Digite o tipo (ex: Auto)">
+        <button type="submit">Buscar</button>
+    </form>
+    <ul>
+        {% for s in resultados %}
+            <li>{{ s.tipo }} - R$ {{ s.valor }} (Cliente: {{ s.cliente.nome }})</li>
+        {% empty %}
+            {% if query %}<li>Nenhum resultado para "{{ query }}"</li>{% endif %}
+        {% endfor %}
+    </ul>
+{% endblock %}

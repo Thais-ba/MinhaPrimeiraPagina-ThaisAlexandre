@@ -1,0 +1,21 @@
+{% extends "seguros/base.html" %}
+
+{% block content %}
+    <div style="font-family: Arial, sans-serif; line-height: 1.6;">
+        <h1>🛡️ Sistema de Gestão de Seguros</h1>
+        <p>Bem-vindo ao painel administrativo.</p>
+
+        <div style="margin-top: 30px; padding: 20px; border: 2px solid #007bff; border-radius: 10px; background-color: #f8f9fa;">
+            <h2 style="color: #007bff; margin-top: 0;">Resumo do Requisito:</h2>
+            <ul style="list-style-type: square; font-size: 1.1em;">
+                <li><strong>Classes Criadas:</strong> Cliente, Seguro e Sinistro.</li>
+                <li><strong>Funcionalidade:</strong> Busca de seguros por tipo (Ex: Auto, Vida, Residencial).</li>
+            </ul>
+        </div>
+        
+        <div style="margin-top: 20px;">
+            <a href="{% url 'add_cliente' %}" style="padding: 10px 15px; background: #28a745; color: white; text-decoration: none; border-radius: 5px;">Cadastrar Novo Cliente</a>
+            <a href="{% url 'buscar' %}" style="padding: 10px 15px; background: #17a2b8; color: white; text-decoration: none; border-radius: 5px; margin-left: 10px;">Ir para Busca</a>
+        </div>
+    </div>
+{% endblock %}

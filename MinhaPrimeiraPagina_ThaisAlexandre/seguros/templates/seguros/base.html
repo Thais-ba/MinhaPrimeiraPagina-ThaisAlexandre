@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <nav>
+        <a href="{% url 'home' %}">Início</a> | 
+        <a href="{% url 'add_cliente' %}">Cadastrar Cliente</a> | 
+        <a href="{% url 'buscar' %}">Pesquisar Seguro</a>
+    </nav>
+    <hr>
+    {% block content %}{% endblock %}
+</body>
+</html>
